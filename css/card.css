@@ -1,0 +1,55 @@
+.back-button {
+    width: 26px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 32px 0 48px 100px;
+}
+.card {
+    display: flex;
+    gap: 125px;
+    margin-left: 100px;
+}
+.card-image {
+    width: 399px;
+    height: 399px;
+}
+.card-image img {
+    width: 100%;
+    object-fit: cover;
+}
+.card-description {
+    width: 609px;
+    display: flex;
+    flex-direction: column;
+    gap: 53px;
+}
+.card-description-text {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.card-description-text h2 {
+    font-family: "Kanit", sans-serif;
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 90%;
+}
+.card-ranking {
+    display: flex;
+}
+.card-buttons {
+    display: flex;
+    gap: 28px;
+}
+.buy-button {
+    display: flex;
+    gap: 10px;
+    color: white;
+    background-color: #000;
+}
+.card-buttons button{
+    padding: 10px 40px;
+    border-radius: 50px;
+}
